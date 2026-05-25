@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #007f80;
+  --color-background-light: #f5f8f8;
+  --color-background-dark: #0f2323;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-background-light text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .sidebar-item-active {
+    @apply bg-primary/10 text-primary border-r-4 border-primary;
+  }
+}
